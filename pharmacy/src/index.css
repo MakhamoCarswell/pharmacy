@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.pdf-safe-colors,
+.pdf-safe-colors * {
+  color: black !important;
+  background-color: white !important;
+  border-color: black !important;
+  position: static !important;
+  box-shadow: none !important;
+  fill: black !important;
+  stroke: black !important;
+  outline-color: black !important;
+}

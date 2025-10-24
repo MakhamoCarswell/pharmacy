@@ -1,0 +1,19 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ],
+  "compilerOptions": {
+    // Skip checking .d.ts files
+    "skipLibCheck": true,
+    
+    // Enable tree shaking to remove unused functions (requires module bundler)
+    "importsNotUsedAsValues": "remove",
+    "preserveValueImports": false,
+    
+    // More aggressive unused code detection
+    "noUnusedLocals": true,
+    "noUnusedParameters": true
+  }
+}
